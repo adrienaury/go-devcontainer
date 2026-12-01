@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v9.2.0 - 2026-12-01
+
+- `Changed` bump golang version from 1.27.3 to 1.27.4
+- `Changed` bump docker version from 29.9.3 to 29.10.1
+- `Changed` bump docker-compose version from 5.7.0 to 5.8.1
+- `Changed` bump goreleaser version from 2.19.0 to 2.20.3
+- `Changed` bump neon version from 1.18.0 to 1.19.0
+- `Changed` bump gotests version from 1.9.0 to 1.10.0
+- `Changed` bump github-cli version from 2.103.3 to 2.106.0
+
 ## v9.1.0 - 2026-11-04
 
 - `Changed` bump golang version from 1.27.1 to 1.27.3
