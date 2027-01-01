@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v10.0.0 - 2027-01-01
+
+- `Changed` bump golang version from 1.27.4 to 1.27.5
+- `Changed` bump base alpine version from 3.24 to 3.25
+- `Changed` bump docker version from 29.10.1 to 29.10.2
+- `Changed` bump golangci-lint version from 2.15.0 to 2.16.0
+- `Changed` bump goreleaser version from 2.20.3 to 2.20.7
+- `Changed` bump gopls version from 0.24.0 to 0.25.0
+- `Changed` bump delve version from 1.27.2 to 1.28.0
+- `Changed` bump gotests version from 1.10.0 to 1.10.2
+- `Changed` bump changie version from 1.26.0 to 1.27.0
+- `Changed` bump github-cli version from 2.106.0 to 2.108.0
+
 ## v9.2.0 - 2026-12-01
 
 - `Changed` bump golang version from 1.27.3 to 1.27.4
